@@ -1,0 +1,74 @@
+{
+  "timestamp": "2026-02-06T04:56:31.194253",
+  "dataset_info": {
+    "total_records": 2000,
+    "cities": [
+      "Nashik",
+      "Nagpur",
+      "Mumbai",
+      "Pune"
+    ],
+    "date_range": {
+      "start": "2024-01-01",
+      "end": "2024-12-30"
+    }
+  },
+  "best_models": [
+    {
+      "City": "Nashik",
+      "Model": "Random Forest",
+      "AUC": 0.6198313930148535,
+      "Accuracy": 0.61
+    },
+    {
+      "City": "Nagpur",
+      "Model": "Neural Network",
+      "AUC": 0.6747181964573269,
+      "Accuracy": 0.65
+    },
+    {
+      "City": "Mumbai",
+      "Model": "Neural Network",
+      "AUC": 0.6931864545083639,
+      "Accuracy": 0.63
+    },
+    {
+      "City": "Pune",
+      "Model": "SVM",
+      "AUC": 0.618627057406664,
+      "Accuracy": 0.62
+    }
+  ],
+  "overall_performance": {
+    "Accuracy": {
+      "SVM": 0.635,
+      "Random Forest": 0.602,
+      "Neural Network": 0.588,
+      "Voting Ensemble": 0.555,
+      "XGBoost": 0.545,
+      "Gradient Boosting": 0.55
+    },
+    "AUC": {
+      "SVM": 0.645,
+      "Random Forest": 0.62,
+      "Neural Network": 0.609,
+      "Voting Ensemble": 0.586,
+      "XGBoost": 0.578,
+      "Gradient Boosting": 0.573
+    },
+    "F1_Score": {
+      "SVM": 0.622,
+      "Random Forest": 0.569,
+      "Neural Network": 0.441,
+      "Voting Ensemble": 0.498,
+      "XGBoost": 0.491,
+      "Gradient Boosting": 0.503
+    }
+  },
+  "training_summary": {
+    "total_models_trained": 24,
+    "cities_covered": 4,
+    "average_auc": 0.6017442486869768,
+    "average_accuracy": 0.5791666666666666
+  }
+}
